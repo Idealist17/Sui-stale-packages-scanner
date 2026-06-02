@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sui Stale Package Scan"
+  short_description: "扫描 Sui 旧包、旧 cap、dynamic field、高优先对象与可中断攻击路径"
+  default_prompt: "Use $sui-stale-package-scan to scan this Sui package family for stale package risk, dynamic-field assets, high_priority_hits, endpoint/runtime metadata, and prioritized attack paths."

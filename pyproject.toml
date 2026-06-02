@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sui-stale-package-scan"
+version = "0.1.0"
+description = "CLI scanner for Sui stale package, stale cap, dynamic field, and TVL-priority analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Codex" }
+]
+dependencies = [
+  "requests>=2.31.0",
+]
+
+[project.scripts]
+sui-stale-package-scan = "sui_stale_package_scan.cli:main"
+
+[tool.setuptools]
+packages = ["sui_stale_package_scan"]
